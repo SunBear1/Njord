@@ -226,3 +226,4 @@ date,coverage_pct,above_bull_pct,below_bear_pct,bias_ratio,base_mae_pp,stocks,ov
 2026-12-03,54.7,30.5,14.7,2.07,30.6,95,PASS,neutral,biotech,14.3
 2026-12-04,55.3,22.3,22.3,1,28.3,94,PASS,neutral,energy,0
 2026-12-05,52.7,22.6,24.7,0.91,33.4,93,PASS,neutral,networking,0
+2026-12-06,52.1,27.7,20.2,1.37,42.1,94,PASS,neutral,biotech,14.3
