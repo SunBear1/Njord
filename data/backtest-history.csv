@@ -253,3 +253,4 @@ date,coverage_pct,above_bull_pct,below_bear_pct,bias_ratio,base_mae_pp,stocks,ov
 2026-12-30,51.6,28,20.4,1.37,39,93,PASS,neutral,networking,0
 2026-12-31,57.9,23.2,18.9,1.22,38.4,95,PASS,neutral,energy,0
 2027-01-01,51.1,29.3,19.6,1.5,36.8,92,PASS,neutral,networking,0
+2027-01-02,46.7,34.4,18.9,1.82,35.5,90,PASS,neutral,cybersecurity,0
